@@ -1,323 +1,257 @@
+# Cassiano Proença
+
+<p align="center">
+  <a href="./README.md">Português</a>
+  ·
+  <a href="./README.en.md">English</a>
+</p>
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0524,50:2d1b69,100:6d28d9&height=220&section=header&text=Cassiano%20Melo&fontSize=52&fontColor=e9d5ff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Fullstack&descAlignY=58&descSize=20" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=NestJS+%2B+Next.js+%2B+TypeScript;Java+%2F+Spring+Boot;AWS+%7C+Docker+%7C+CI%2FCD;Building+SyncNex+%40+Mind+Consulting" alt="Typing SVG" />
+<img src="./profile/banner.svg" alt="Cassiano Proença, desenvolvedor fullstack" width="100%"/>
 
 <br/>
 
-![Education](https://img.shields.io/badge/Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-UNICID-6d28d9?style=flat-square&labelColor=0f0524)
-![Location](https://img.shields.io/badge/📍-Sorocaba,%20SP,%20Brazil-4c1d95?style=flat-square&labelColor=0f0524)
-
-<br/>
-
-<a href="https://cassianoproenca.github.io"><img src="https://img.shields.io/badge/Portfolio-6d28d9?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1e1033"/></a>
-<a href="https://www.linkedin.com/in/cassiano-melo-679938326/"><img src="https://img.shields.io/badge/LinkedIn-4c1d95?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e1033"/></a>
-<a href="mailto:cassianomeloprofissional@gmail.com"><img src="https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e1033"/></a>
-<a href="https://github.com/CassianoProenca"><img src="https://img.shields.io/badge/GitHub-2e1065?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1033"/></a>
+<img src="https://img.shields.io/badge/Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-UNICID-B91C1C?style=flat-square&labelColor=171717" alt="Formação"/>
+<img src="https://img.shields.io/badge/Sorocaba-SP-3F3F46?style=flat-square&labelColor=171717" alt="Local"/>
+<img src="https://img.shields.io/badge/Ingl%C3%AAs-Avan%C3%A7ado-3F3F46?style=flat-square&labelColor=171717" alt="Inglês"/>
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=CassianoProenca&color=6d28d9&style=flat-square&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/CassianoProenca?color=8b5cf6&style=flat-square&label=Followers)
-![Stars](https://img.shields.io/github/stars/CassianoProenca?color=a78bfa&style=flat-square&label=Stars)
+<a href="https://cassianoproenca.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-B91C1C?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=171717" alt="Portfólio"/></a>
+<a href="https://www.linkedin.com/in/cassiano-melo-679938326/"><img src="https://img.shields.io/badge/LinkedIn-3F3F46?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=171717" alt="LinkedIn"/></a>
+<a href="mailto:cassianomeloprofissional@gmail.com"><img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=171717" alt="Email"/></a>
+<a href="https://github.com/CassianoProenca"><img src="https://img.shields.io/badge/GitHub-27272A?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub"/></a>
 
 </div>
 
-<br/>
+Desenvolvedor fullstack na Mind Consulting. Trabalho em produto web e mobile, do backend ao deploy.
+Na maior parte do tempo uso Next.js, NestJS e Expo. Também tenho base sólida em Java e Spring Boot.
 
-## 🧬 About Me
-
-```yaml
-name: "Cassiano Melo"
-role: "Fullstack Developer"
-company: "Mind Consulting"
-location: "Sorocaba, SP - Brazil"
-degree: "Bacharelado em Ciência da Computação - UNICID (último semestre)"
-focus: ["Backend Engineering", "Product Engineering", "Cloud Infrastructure"]
-languages: ["Português (nativo)", "Inglês (avançado)"]
-```
-
-Desenvolvedor fullstack com experiência em sistemas web de complexidade real, atuando atualmente em ambiente de consultoria com projetos de produto **B2C/C2C** voltados à geração de receita. Tenho vivência completa do ciclo de desenvolvimento — do levantamento de requisitos ao deploy — incluindo um sistema de Helpdesk entregue de forma **100% solo**, atendendo mais de **300 usuários ativos** em produção.
-
-No dia a dia, transito entre **Node.js/NestJS** e **Java/Spring Boot** no backend, **Next.js/React** no frontend e **Expo (React Native)** no mobile — sempre com foco em código rastreável, documentado e pronto para escalar. Além do trabalho na consultoria, construo produtos próprios sob um modelo de software house, incluindo o SaaS **SyncNex**, uma plataforma B2B de operações e helpdesk de TI.
+## Sobre
 
 ```yaml
-Open_To:
-  - Oportunidades Backend / Fullstack (Node.js, NestJS, Java/Spring)
-  - Projetos com stack AWS + Docker + CI/CD
-  - Colaborações open source
-  - Conversas sobre produto e arquitetura de software
+nome: "Cassiano Proença"
+funcao: "Desenvolvedor Fullstack"
+empresa: "Mind Consulting"
+local: "Sorocaba, SP"
+formacao: "Ciência da Computação — UNICID (conclusão prevista para o fim de 2027)"
+idiomas: ["Português (nativo)", "Inglês (avançado, Wizard)"]
+foco: ["Backend", "Produto", "Cloud", "IA aplicada"]
 ```
 
-<br/>
+Atuo no ciclo completo: requisito, implementação, deploy e operação.
+Gosto de sistema com regra de negócio real, rastreio e manutenção previsível.
 
-## 🛠️ Tech Stack
+No dia a dia da consultoria, o trabalho mistura Next.js, NestJS e Expo (React Native).
+Fora isso, uso Java e Spring Boot com o mesmo cuidado de arquitetura.
+Também aplico IA no produto: vetorização, classificação, RAG, MCP e busca no conhecimento do sistema.
 
-**Languages**
+Na prefeitura de Votorantim, o helpdesk interno saiu do improviso e passou a atender a infraestrutura pública da cidade.
+Hoje o sistema tem mais de 600 usuários e mais de 5.800 chamados resolvidos.
 
-<img src="https://skillicons.dev/icons?i=ts,js,java,html,css" />
+Além do trabalho, construo o NexOps, um SaaS B2B de atendimento e governança de TI.
 
-**Frontend**
+## Stack
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind" />
+**Linguagens**
 
-**Backend & Databases**
+![TypeScript](https://img.shields.io/badge/TypeScript-171717?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-171717?style=flat-square&logo=openjdk&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,fastify,spring,mysql,postgres,redis,prisma" />
+**Frontend e mobile**
 
-**Mobile**
+![Next.js](https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-171717?style=flat-square&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-171717?style=flat-square&logo=vite&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-171717?style=flat-square&logo=expo&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-171717?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=react" /> `Expo (React Native)`
+**Backend e dados**
 
-**Cloud, DevOps & Tooling**
+![NestJS](https://img.shields.io/badge/NestJS-171717?style=flat-square&logo=nestjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-171717?style=flat-square&logo=springboot&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-171717?style=flat-square&logo=fastify&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-171717?style=flat-square&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-171717?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-171717?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-171717?style=flat-square&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-171717?style=flat-square&logo=prisma&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-171717?style=flat-square&logo=flyway&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,git,github,figma" />
+**Cloud, entrega e IA**
 
-<br/>
+![AWS](https://img.shields.io/badge/AWS-171717?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-171717?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-171717?style=flat-square&logo=githubactions&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-171717?style=flat-square&labelColor=171717)
+![MCP](https://img.shields.io/badge/MCP-171717?style=flat-square&labelColor=171717)
 
-## 🎯 Engineering Focus
+## Foco técnico
 
-<div align="center">
-
-| Domain | Proficiency | Details |
-|---|:---:|---|
-| **Backend APIs** | ⭐⭐⭐⭐⭐ | REST APIs em NestJS e Spring Boot, autenticação JWT, arquitetura em camadas |
-| **Cloud Infra (AWS)** | ⭐⭐⭐⭐ | Responsável direto pela infraestrutura AWS de cliente em produção |
-| **Frontend Moderno** | ⭐⭐⭐⭐ | Next.js, React, React Query, React Hook Form + Zod, shadcn/ui |
-| **Mobile** | ⭐⭐⭐ | Aplicações com Expo (React Native) integradas ao stack da empresa |
-| **DevOps / CI-CD** | ⭐⭐⭐⭐ | Docker, Docker Compose, GitHub Actions, deploy em VPS própria |
-| **Product Engineering** | ⭐⭐⭐⭐ | Construção independente de SaaS, do naming à arquitetura técnica |
-
-</div>
-
-<br/>
-
-## 🚀 Featured Projects
-
-<details>
-<summary><b>🔷 SyncNex — Plataforma B2B de Operações e Helpdesk de TI</b></summary>
-<br/>
-
-Produto SaaS próprio, construído como base replicável (`saas-template`) para uma software house de micro-SaaS. Foco em simplicidade arquitetural e previsibilidade de manutenção em vez de over-engineering.
-
-| Aspecto | Detalhe |
+| Área | O que eu cubro |
 |---|---|
-| **Stack** | NestJS, TypeScript, TypeORM, PostgreSQL, JWT + Passport, argon2, Swagger |
-| **Arquitetura** | Camadas clássicas, migrations versionadas, `synchronize: false` |
-| **Modelo** | SaaS B2B — planos de R$199/mês e R$399/mês |
-| **Domínio** | syncnex.com.br |
-| **Decisões técnicas** | TypeORM escolhido no lugar do Prisma pela familiaridade com o modelo JPA |
+| Backend | APIs em NestJS e Spring Boot, autenticação, camadas e persistência |
+| Frontend | Next.js, React, Vite, formulários e interface de produto |
+| Mobile | Expo (React Native) no stack atual da empresa |
+| Dados | PostgreSQL, pgvector, MySQL, Redis, Prisma e Flyway |
+| Cloud | AWS em produção: rede, compute, dados, storage, identidade e borda |
+| IA aplicada | Vetorização, classificação, RAG, MCP e contexto do sistema |
+| Produto | SaaS próprio, do problema operacional até o deploy |
 
-Produto pensado para operações e suporte técnico de empresas, com foco em rastreabilidade de chamados e SLA.
+### AWS em uso
 
-</details>
+EC2, ECS, ECR, VPC, ALB, RDS e Aurora, S3, CloudFront, ElastiCache, IAM, Secrets Manager, certificados, OIDC, Rekognition, Cloud Map e faturamento.
 
-<details>
-<summary><b>🎫 Helpdesk Interno — Prefeitura Municipal de Votorantim</b></summary>
-<br/>
+## Projetos
 
-| Aspecto | Detalhe |
+### NexOps
+
+SaaS B2B para tirar o atendimento de TI do WhatsApp, do telefone e da planilha.
+O fluxo cobre abertura, triagem, responsável, SLA, histórico, ativos e governança.
+A IA entra como camada opcional, com classificação e base de conhecimento.
+
+| Campo | Detalhe |
 |---|---|
-| **Stack** | Fastify, Vite, TypeScript |
-| **Scale** | +300 usuários ativos em produção |
-| **Performance** | Mínima incidência de bugs em produção |
-| **Impacto** | Desenvolvido solo, do zero ao deploy, em ~3 meses |
-| **Repositório** | Projeto institucional (privado) |
+| Stack | Java 21, Spring Boot 3, React, Vite, PostgreSQL, Flyway, Redis |
+| Arquitetura | Monólito modular, multi-tenant, hexagonal |
+| Status | Em produção |
+| Site | [getnexops.com.br](https://getnexops.com.br) |
 
-Sistema completo de abertura, triagem e acompanhamento de chamados internos, desenvolvido de forma independente do levantamento de requisitos ao deploy.
+### Helpdesk municipal — Prefeitura de Votorantim
 
-</details>
+Sistema de abertura, triagem e acompanhamento de chamados de TI.
+Atende escolas, UBS, prédios públicos e os polos da cidade.
 
-<details>
-<summary><b>🐾 Sistema de Gestão de Pets — Secretaria de Meio Ambiente</b></summary>
-<br/>
-
-| Aspecto | Detalhe |
+| Campo | Detalhe |
 |---|---|
-| **Stack** | Fastify, Vite, TypeScript |
-| **Módulos** | Painel admin + portal público |
-| **Funcionalidades** | Cadastro de pets/responsáveis, mapa de calor, transferência de titularidade, exportação de documentos |
-| **Público** | Inscrição de eventos via portal público |
-| **Repositório** | Projeto institucional (privado) |
+| Stack | Fastify, Vite, TypeScript |
+| Escala | Mais de 600 usuários e mais de 5.800 chamados resolvidos |
+| Entrega | Do levantamento ao deploy |
+| Código | Institucional, privado |
 
-Plataforma dupla (admin + público) para gestão municipal de pets, incluindo geração de relatórios e eventos.
+### Gestão de eventos de pets — Secretaria de Meio Ambiente
 
-</details>
+Painel administrativo e portal público para eventos, inscrição, presença e leitura geográfica da demanda.
+Também cobre cadastro de pets e responsáveis.
 
-<details>
-<summary><b>📄 Mini ERP de TI — Gestão de Contratos</b></summary>
-<br/>
-
-| Aspecto | Detalhe |
+| Campo | Detalhe |
 |---|---|
-| **Stack** | Fastify, Vite, TypeScript |
-| **Funcionalidades** | Alertas de vencimento de contratos, geração de atestados de execução |
-| **Gestão** | Contratos de estagiários + notificações automáticas por e-mail |
-| **Repositório** | Projeto institucional (privado) |
+| Stack | Node.js, Fastify, React, TanStack Router, Leaflet |
+| Código | Institucional, privado |
 
-ERP interno para controle de contratos de licitação com automações de notificação e emissão de documentos.
+### Assinaturas digitais de voluntários — Prefeitura de Votorantim
 
-</details>
+Sistema para gestão de assinaturas digitais de voluntários, feito na prefeitura.
 
-<details>
-<summary><b>🚚 fretepagoo.com — Landing Page</b></summary>
-<br/>
-
-| Aspecto | Detalhe |
+| Campo | Detalhe |
 |---|---|
-| **Stack** | React |
-| **Cliente** | Empresa de transporte refrigerado de cargas |
-| **Integração** | Contato via WhatsApp |
-| **Status** | Em produção |
+| Código | Institucional, privado |
 
-</details>
+### Donation System
 
-<br/>
+Sistema open source para ONG controlar produtos, lotes, estoque e movimentação de doações.
+Tem autenticação por perfil, etiquetas EAN-13 e operação pensada para o dia a dia.
 
-## 💼 Experience
+| Campo | Detalhe |
+|---|---|
+| Stack | Java, Spring Boot 3, React 19, PostgreSQL, Docker |
+| Repositório | [github.com/CassianoProenca/donation-system](https://github.com/CassianoProenca/donation-system) |
 
-<table>
-<tr>
-<td width="100%">
+### Novera Imports
 
-**Desenvolvedor Full Stack Junior** · Mind Consulting
-`05/2026 – Presente`
+Vitrine comercial de veículos premium, com catálogo e contato.
+Frontend e API próprios, publicados em produção.
 
-Consultoria de tecnologia com projetos B2C/C2C voltados à geração de receita para clientes.
+| Campo | Detalhe |
+|---|---|
+| Stack | React, Vite, TypeScript, Fastify, Prisma, PostgreSQL |
+| Site | [noveraimports.com.br](https://noveraimports.com.br) |
 
-- Responsabilidade direta pela infraestrutura AWS de cliente em produção
-- Condução de projeto próprio de ponta a ponta, com autonomia crescente
-- Manutenção evolutiva e corretiva em outros 4 softwares do portfólio de clientes
-- Atuação com NestJS, Next.js, Expo (React Native), MySQL, Prisma, shadcn/ui, React Query, React Hook Form e Zod
+### Frete Pago
 
-`NestJS` `Next.js` `Expo` `MySQL` `Prisma` `AWS` `React Query`
+Landing page de transporte refrigerado, com cotação via WhatsApp.
 
-</td>
-</tr>
-<tr>
-<td width="100%">
+| Campo | Detalhe |
+|---|---|
+| Stack | React, Vite, TypeScript, Tailwind CSS |
+| Site | [fretepagoo.com](https://fretepagoo.com) |
 
-**Desenvolvedor Full Stack** · Prefeitura Municipal de Votorantim
+## Experiência
+
+**Desenvolvedor Fullstack** · Mind Consulting
+`05/2026 – presente`
+
+Consultoria de software com produtos web e mobile para clientes.
+
+- Desenvolvimento fullstack com Next.js, NestJS e Expo (React Native)
+- Persistência com MySQL, PostgreSQL, Redis e Prisma
+- Infraestrutura AWS de cliente em produção
+- Manutenção e evolução de outros sistemas do portfólio
+
+**Desenvolvedor Fullstack** · Prefeitura Municipal de Votorantim
 `04/2025 – 05/2026`
 
-- Helpdesk Interno desenvolvido solo em 3 meses, do zero ao deploy, atendendo +300 usuários ativos
-- Sistema de Gestão de Pets com painel admin e portal público
-- Mini ERP de TI para controle de contratos de licitação com automações
+- Helpdesk interno para a infraestrutura pública da cidade
+- Gestão de eventos de pets, com painel admin e portal público
+- Sistema de assinaturas digitais para voluntários
 
-`Fastify` `Vite` `TypeScript` `Node.js`
+**Freelance** · projetos próprios e clientes
+`2024 – presente`
 
-</td>
-</tr>
-<tr>
-<td width="100%">
+- Novera Imports e Frete Pago em produção
+- Donation System como projeto open source
 
-**Desenvolvedor Freelance** · Projetos próprios / clientes
-`2024 – Presente`
-
-- fretepagoo.com — landing page React em produção com integração via WhatsApp
-
-`React` `Freelance`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🏆 Achievements
-
-<div align="center">
-
-| Recognition | Details |
-|---|---|
-| **+300 usuários ativos** | Helpdesk institucional desenvolvido 100% solo |
-| **Infra AWS em produção** | Responsabilidade direta pela infraestrutura de cliente |
-| **4 certificações Rocketseat** | Java, Node.js, NestJS e Microsserviços com Spring Cloud |
-| **Produto SaaS próprio** | Arquitetura e stack definidas do zero para SyncNex |
-
-</div>
-
-<br/>
-
-## 📜 Certifications
+## Certificações
 
 **Rocketseat**
 
-![Java](https://img.shields.io/badge/Java-Forma%C3%A7%C3%A3o-6d28d9?style=flat-square&logo=coffeescript&logoColor=white&labelColor=1e1033)
-![Node.js](https://img.shields.io/badge/Node.js-Forma%C3%A7%C3%A3o-6d28d9?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=1e1033)
-![NestJS](https://img.shields.io/badge/NestJS-Micro%20Certificado-6d28d9?style=flat-square&logo=nestjs&logoColor=white&labelColor=1e1033)
-![Spring Cloud](https://img.shields.io/badge/Microsserviços%20com%20Spring%20Cloud-6d28d9?style=flat-square&logo=spring&logoColor=white&labelColor=1e1033)
+![Java](https://img.shields.io/badge/Java-Forma%C3%A7%C3%A3o-B91C1C?style=flat-square&labelColor=171717)
+![Node.js](https://img.shields.io/badge/Node.js-Forma%C3%A7%C3%A3o-B91C1C?style=flat-square&labelColor=171717)
+![NestJS](https://img.shields.io/badge/NestJS-Micro%20certificado-B91C1C?style=flat-square&labelColor=171717)
+![Spring Cloud](https://img.shields.io/badge/Microsservi%C3%A7os%20com%20Spring%20Cloud-B91C1C?style=flat-square&labelColor=171717)
 
-<br/>
+## GitHub
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=CassianoProenca&show_icons=true&theme=radical&hide_border=true&bg_color=0f0524&title_color=a78bfa&icon_color=8b5cf6&text_color=e9d5ff" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=CassianoProenca&theme=radical&hide_border=true&background=0f0524&stroke=6d28d9&ring=8b5cf6&fire=a78bfa&currStreakLabel=e9d5ff" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CassianoProenca&layout=compact&theme=radical&hide_border=true&bg_color=0f0524&title_color=a78bfa&text_color=e9d5ff" width="49%"/>
-
-</div>
-
-<br/>
-
-<br/>
-
-## 📈 Contribution Activity
+Os cards abaixo ficam neste repositório. Um workflow atualiza os arquivos todo dia.
+A imagem não depende de um servidor externo na hora em que o perfil abre.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CassianoProenca&theme=react-dark&bg_color=0f0524&color=a78bfa&line=8b5cf6&point=e9d5ff&hide_border=true" width="100%"/>
+<img src="./profile/streak.svg" alt="Sequência de contribuições no GitHub" width="98%"/>
+
+<img src="./profile/top-langs.svg" alt="Linguagens mais usadas no GitHub" width="48%"/>
+<img src="./profile/pin-donation-system.svg" alt="Repositório donation-system" width="48%"/>
 
 </div>
 
-<br/>
-
-<br/>
-
-## 🔭 Current Focus
+## Agora
 
 ```yaml
-learning:
-  - "Padrões avançados de arquitetura em NestJS"
-  - "Boas práticas de escalabilidade AWS"
+trabalho:
+  - "Next.js, NestJS e Expo na Mind Consulting"
+  - "NexOps em produção"
 
-building:
-  - "SyncNex — plataforma B2B de operações e helpdesk de TI"
-  - "saas-template — base replicável para novos produtos"
+aprofundando:
+  - "NestJS e Next.js, no mesmo nível que já tenho em Spring"
+  - "IA no produto: RAG, MCP, vetorização e classificação"
 
-exploring:
-  - "Automação de marketing via WhatsApp (Beehive)"
-  - "Open Finance Brasil para produtos fintech"
-
-open_to:
-  - "Oportunidades Backend / Fullstack"
-  - "Colaborações open source"
-  - "Projetos com Node.js, NestJS ou Java/Spring"
+estudando:
+  - "Mobile nativo com Kotlin e Swift"
 ```
 
-<br/>
-
-## 📬 Connect
+## Contato
 
 <div align="center">
 
-<a href="mailto:cassianomeloprofissional@gmail.com"><img src="https://img.shields.io/badge/Gmail-6d28d9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e1033"/></a>
-<a href="https://www.linkedin.com/in/cassiano-melo-679938326/"><img src="https://img.shields.io/badge/LinkedIn-4c1d95?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e1033"/></a>
-<a href="https://github.com/CassianoProenca"><img src="https://img.shields.io/badge/GitHub-2e1065?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1033"/></a>
-<a href="https://cassianoproenca.github.io"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1e1033"/></a>
+<a href="mailto:cassianomeloprofissional@gmail.com"><img src="https://img.shields.io/badge/Gmail-B91C1C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=171717" alt="Gmail"/></a>
+<a href="https://www.linkedin.com/in/cassiano-melo-679938326/"><img src="https://img.shields.io/badge/LinkedIn-3F3F46?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=171717" alt="LinkedIn"/></a>
+<a href="https://github.com/CassianoProenca"><img src="https://img.shields.io/badge/GitHub-27272A?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub"/></a>
+<a href="https://cassianoproenca.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-B91C1C?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=171717" alt="Portfólio"/></a>
 
-</div>
+<br/><br/>
 
-<br/>
-
-<div align="center">
-
-*"Código bem documentado hoje é o tempo que você economiza amanhã."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:2d1b69,100:0f0524&height=120&section=footer" width="100%"/>
+<img src="./profile/footer.svg" alt="Faixa de rodapé" width="100%"/>
 
 </div>

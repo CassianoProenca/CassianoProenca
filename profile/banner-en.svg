@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-labelledby="title desc">
+  <title id="title">Cassiano Proença</title>
+  <desc id="desc">Fullstack Developer</desc>
+  <rect width="1200" height="72" fill="#111111"/>
+  <rect x="0" y="0" width="10" height="72" fill="#DC2626"/>
+  <text x="36" y="44" fill="#A3A3A3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Fullstack Developer · Mind Consulting · Sorocaba, SP</text>
+</svg>
